@@ -1,0 +1,58 @@
+[
+    {
+        "title": "微積分",
+        "author": "Kobe Bryant",
+        "status": "借出中",
+        "borrow_count": 10,
+        "search_count": 25
+    },
+    {
+        "title": "經濟學",
+        "author": "Stephen Curry",
+        "status": "借出中",
+        "borrow_count": 1,
+        "search_count": 7
+    },
+    {
+        "title": "統計學",
+        "author": "Michal Jordan",
+        "status": "借出中",
+        "borrow_count": 1,
+        "search_count": 7
+    },
+    {
+        "title": "數理統計",
+        "author": "黃文璋",
+        "status": "借出中",
+        "borrow_count": 2,
+        "search_count": 9
+    },
+    {
+        "title": "個體經濟學",
+        "author": "Lebron James",
+        "status": "在架上",
+        "borrow_count": 0,
+        "search_count": 6
+    },
+    {
+        "title": "總體經濟學",
+        "author": "梁斐琪",
+        "status": "在架上",
+        "borrow_count": 0,
+        "search_count": 5
+    },
+    {
+        "title": "Python資料結構",
+        "author": "蔡明志",
+        "status": "在架上",
+        "borrow_count": 0,
+        "search_count": 5
+    },
+    {
+        "title": "資料處理",
+        "author": "徐士勛",
+        "status": "在架上",
+        "borrow_count": 0,
+        "search_count": 3
+    }
+]
